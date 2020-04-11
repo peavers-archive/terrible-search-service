@@ -14,7 +14,6 @@ import org.elasticsearch.client.RestHighLevelClient;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
 
-/** @author Chris Turner (***REDACTED-EMAIL***) */
 @Slf4j
 @Configuration
 public class SearchConfig {
